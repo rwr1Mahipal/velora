@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  *::before,
+  *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  body {
+    @apply min-h-screen w-full antialiased text-[#111] bg-[#fbfbfb];
+  }
+  a {
+    @apply text-inherit no-underline;
+  }
+  ul {
+    @apply list-none;
+  }
+}
